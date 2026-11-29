@@ -1,0 +1,12 @@
+﻿{
+    "version":  "1.0.1",
+    "lastUpdated":  "2026-11-29",
+    "repo":  "https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP",
+    "files":  {
+                  "advanced":  "Pixelance.Win.RemoteSupport.Advanced.zip",
+                  "lite":  "Pixelance.Win.RemoteSupport.Lite.zip",
+                  "micro":  "Pixelance.Win.RemoteSupport.Micro.zip",
+                  "msix":  "Pixelance.Win.RemoteSupport.Lite.msix",
+                  "setup":  "PXWinTool-Setup.exe"
+              }
+}
