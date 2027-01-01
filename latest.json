@@ -1,7 +1,7 @@
-﻿{
+{
     "version":  "1.0.9",
     "lastUpdated":  "2027-01-01",
-    "repo":  "https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP",
+    "repo":  "https://github.com/pixelanceteam/superapp-wintool-setup",
     "files":  {
                   "advanced":  "Pixelance.Win.RemoteSupport.Advanced.zip",
                   "lite":  "Pixelance.Win.RemoteSupport.Lite.zip",
