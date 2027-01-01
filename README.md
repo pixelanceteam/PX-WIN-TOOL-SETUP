@@ -6,16 +6,18 @@ Official installer binaries are published on **GitHub Releases** only. Do not ad
 
 ## Download
 
-**[PXWinTool-Setup.exe](https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP/releases/latest/download/PXWinTool-Setup.exe)**
+All editions are Windows installers published on **GitHub Releases**.
 
-Direct link:
+| Edition | Installer | Notes |
+| --- | --- | --- |
+| **Advanced** | [PXWinTool-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-Setup.exe) | Full product: PXWinTool + QueryManager + Backup + Settings. Runtime included. |
+| **Advanced Lite** | [PXWinTool-Advanced-Lite-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-Advanced-Lite-Setup.exe) | Same content, framework-dependent. Requires the .NET 10 Desktop Runtime; the installer downloads it when missing. |
+| **RemoteSupport** | [PXWinTool-RemoteSupport-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-RemoteSupport-Setup.exe) | Customer-side remote support window. Runtime included. |
+| **RemoteSupport Lite** | [PXWinTool-RemoteSupport-Lite-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-RemoteSupport-Lite-Setup.exe) | Same window, framework-dependent. Requires the .NET 10 Desktop Runtime; the installer downloads it when missing. |
 
-```
-https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP/releases/latest/download/PXWinTool-Setup.exe
-```
+Each installer asks whether to install the app or to run it directly (quick run, no installation).
 
-[All releases](https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP/releases)
-
+[All releases](https://github.com/pixelanceteam/superapp-wintool-setup/releases)
 ## License
 
 | Document | Applies to |
@@ -41,16 +43,18 @@ Resmi kurulum dosyaları yalnızca **GitHub Releases** üzerinden yayımlanır. 
 
 ## İndir
 
-**[PXWinTool-Setup.exe](https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP/releases/latest/download/PXWinTool-Setup.exe)**
+Tüm sürümler **GitHub Releases** altında Windows kurulum dosyası olarak yayınlanır.
 
-Doğrudan bağlantı:
+| Sürüm | Kurulum dosyası | Not |
+| --- | --- | --- |
+| **Advanced** | [PXWinTool-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-Setup.exe) | Tam ürün: PXWinTool + QueryManager + Yedekleme + Ayarlar. Runtime gömülü. |
+| **Advanced Lite** | [PXWinTool-Advanced-Lite-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-Advanced-Lite-Setup.exe) | Aynı içerik, framework-dependent. .NET 10 Desktop Runtime ister; setup gerekirse indirip kurar. |
+| **RemoteSupport** | [PXWinTool-RemoteSupport-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-RemoteSupport-Setup.exe) | Müşteri tarafı uzak bağlantı penceresi. Runtime gömülü. |
+| **RemoteSupport Lite** | [PXWinTool-RemoteSupport-Lite-Setup.exe](https://github.com/pixelanceteam/superapp-wintool-setup/releases/latest/download/PXWinTool-RemoteSupport-Lite-Setup.exe) | Aynı pencere, framework-dependent. .NET 10 Desktop Runtime ister; setup gerekirse indirip kurar. |
 
-```
-https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP/releases/latest/download/PXWinTool-Setup.exe
-```
+Her kurulum dosyası, uygulamayı kurmayı veya kurulum yapmadan doğrudan çalıştırmayı (hızlı başlat) sorar.
 
-[Tüm sürümler](https://github.com/pixelanceteam/PX-WIN-TOOL-SETUP/releases)
-
+[Tüm sürümler](https://github.com/pixelanceteam/superapp-wintool-setup/releases)
 ## Lisans
 
 | Belge | Kapsam |

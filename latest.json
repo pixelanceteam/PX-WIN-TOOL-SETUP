@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "1.1.1",
+    "version":  "1.1.2",
     "lastUpdated":  "2027-01-01",
     "repo":  "https://github.com/pixelanceteam/superapp-wintool-setup",
     "files":  {
-                  "advanced":  "Pixelance.Win.RemoteSupport.Advanced.zip",
-                  "lite":  "Pixelance.Win.RemoteSupport.Lite.zip",
-                  "micro":  "Pixelance.Win.RemoteSupport.Micro.zip",
-                  "msix":  "Pixelance.Win.RemoteSupport.Lite.msix",
-                  "setup":  "PXWinTool-Setup.exe"
+                  "advanced":  "PXWinTool-Setup.exe",
+                  "advancedlite":  "PXWinTool-Advanced-Lite-Setup.exe",
+                  "remotesupport":  "PXWinTool-RemoteSupport-Setup.exe",
+                  "remotesupportlite":  "PXWinTool-RemoteSupport-Lite-Setup.exe",
+                  "msix":  "Pixelance.Win.RemoteSupport.Lite.msix"
               }
 }
